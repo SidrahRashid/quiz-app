@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body class="center">
+    <h2>Question {{ question_number }} of {{ total_questions }}</h2>
+    <h3>{{ question['question'] }}</h3>
+    <form method="post">
+        {% for option in question['options'] %}
+            <button type="submit" name="option" value="{{ option }}" class="button">{{ option }}</button><br><br>
+        {% endfor %}
+    </form>
+</body>
+</html>

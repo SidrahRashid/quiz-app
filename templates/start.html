@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Start Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body class="center">
+    <h1>Welcome to the Quiz Game!</h1>
+    <form action="{{ url_for('quiz') }}" method="post">
+        <button type="submit" class="button">Start Quiz</button>
+    </form>
+</body>
+</html>
